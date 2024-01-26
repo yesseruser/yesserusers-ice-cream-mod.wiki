@@ -1,3 +1,5 @@
+![cocoa_ice_cream](https://github.com/yesseruser/yesserusers-ice-cream-mod/assets/67008763/2ed4c027-63e2-4771-b180-e8633085c7e8)
+
 **Cocoa Ice Cream** is a food item that can be eaten by the player.
 
 ## Obtaining
