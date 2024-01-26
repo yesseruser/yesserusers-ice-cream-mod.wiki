@@ -11,4 +11,4 @@
 
 ### Food
 
-To eat a Milk Ice Cream, press and hold use while it is selected in the hotbar. Eating one restores 8 hunger (8 halves of a drumstick) and 0.3 hunger saturation. Eating it also has a 40% chance of dealing Slowness 1 effect to the player for 5 seconds.
+To eat a Milk Ice Cream, press and hold use while it is selected in the hotbar. Eating one restores 8 hunger (8 halves of a drumstick) and 0.4 hunger saturation. Eating it also has a 40% chance of dealing Slowness 1 effect to the player for 5 seconds.
