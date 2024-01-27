@@ -1,5 +1,6 @@
 
-![milk_ice_cream](https://github.com/yesseruser/yesserusers-ice-cream-mod/assets/67008763/29812a2e-37a5-4e15-b28e-e47d3c886e0d)
+![milk_ice_cream](https://github.com/yesseruser/yesserusers-ice-cream-mod/assets/67008763/29812a2e-37a5-4e15-b28e-e47d3c886e0d)  
+<sup>yesserusers_ice_cream_mod:milk_ice_cream</sup>
 
 **Milk Ice Cream** is a food item that can be eaten by the player.
 
