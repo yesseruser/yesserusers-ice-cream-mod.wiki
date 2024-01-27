@@ -1,4 +1,5 @@
-![sweet_berry_ice_cream](https://github.com/yesseruser/yesserusers-ice-cream-mod/assets/67008763/1fd7d47b-1744-4af1-aa6c-ef9b9aa0b729)
+![sweet_berry_ice_cream](https://github.com/yesseruser/yesserusers-ice-cream-mod/assets/67008763/1fd7d47b-1744-4af1-aa6c-ef9b9aa0b729)  
+<sup>yesserusers_ice_cream_mod:sweet_berry_ice_cream</sup>
 
 **Sweet Berry Ice Cream** is a food item that can be eaten by the player.
 
